@@ -4,11 +4,9 @@ Waypoint is a React chat interface backed by a FastAPI service. The service uses
 
 ## Demo
 
-<video src="./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4" controls muted playsinline>
-  Your browser does not support embedded videos.
-</video>
+[![Waypoint Travel Planner demo](./demo-preview.gif)](./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4)
 
-[Download or open the demo video](./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4)
+[Open or download the full demo video](./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4)
 
 ## Architecture
 
