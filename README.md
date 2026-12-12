@@ -2,6 +2,14 @@
 
 Waypoint is a React chat interface backed by a FastAPI service. The service uses a LangGraph workflow to collect trip details, look up flight and hotel information, and generate a travel plan. LangGraph checkpoints each conversation in SQLite using the browser-generated session ID as its thread ID.
 
+## Demo
+
+<video src="./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4" controls muted playsinline>
+  Your browser does not support embedded videos.
+</video>
+
+[Download or open the demo video](./1e1938fc-5761-4b1a-a3d6-6c3af116e412.mp4)
+
 ## Architecture
 
 ```mermaid
